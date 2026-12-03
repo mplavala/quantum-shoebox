@@ -18,6 +18,7 @@ Documents such as a bill of materials, STL files for the optical setup, and cont
 ### Video descriptions
 
 1. [I'm a Mathematician, So I'm Building a Qubit – In a Shoebox](videos/video_01.md) ([YouTube](https://youtu.be/8iLudTZ9914))
+1. [The 2 500 € Qubit Nobody Asked For](videos/video_02.md) ([YouTube](https://youtu.be/fFQSsPR6AU4))
 
 ## Scientific background and prior work
 
